@@ -1,0 +1,45 @@
+﻿<html>
+	<head>
+		<title>Insert The Record</title>
+	<link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+	<script src="~/lib/jquery/dist/jquery.min.js"></script>
+	<script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+	</head>
+
+	<body>
+		<div class="container">
+			<form method="post" action="/Home/CreateAfter">
+			<div class="table table-responsive">
+				<table class="table table-bordered">
+					<tr>
+						<td>Enter Name:</td>
+						<td>
+							<input type="text" name="Name" />
+						</td>
+					</tr>
+
+				<tr>
+					<td>Enter Email:</td>
+					<td>
+						<input type="text" name="Email" />
+					</td>
+				</tr>
+
+				<tr>
+					<td>Enter Address:</td>
+					<td>
+						<input type="text" name="Address" />
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+					<button class="btn btn-success">Add Record</button>
+						</td>
+				</tr>
+				</table>
+			</div>
+			</form>
+		</div>
+	</body>
+</html>

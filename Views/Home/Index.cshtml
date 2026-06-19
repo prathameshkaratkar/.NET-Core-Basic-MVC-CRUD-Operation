@@ -1,0 +1,48 @@
+﻿<html>
+	<head>
+		<title>List of All The Students</title>
+	<link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+	<script src="~/lib/jquery/dist/jquery.min.js"></script>
+	<script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+
+	</head>
+	<body>
+		<div class="container">
+			<a href="Home/Create" class="btn btn-primary">Create Record</a>
+			<hr />
+		<div class="table-responsive">
+			<table class="table table-bordered text-center">
+		<thead>
+			<tr>
+				<th>Id</th>
+				<th>Name</th>
+				<th>Email</th>
+				<th>Address</th>
+			</tr>
+
+		</thead>
+		
+		<tbody>
+				@foreach(var item in Model) 
+				{
+					<tr>
+						<td>@item.Id</td>
+						<td>@item.Name</td>
+						<td>@item.Email</td>
+						<td>@item.Address</td>
+						<td>
+							<a href="/Home/Edit/@item.Id">Edit</a>
+						</td>
+
+						<td>
+							<a href="/Home/Delete/@item.Id">Delete</a>
+						</td>
+					</tr>
+
+				}
+		</tbody>
+			</table>
+	</div>
+	</div>
+	</body>
+</html>
