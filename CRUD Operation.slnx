@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="../Demo2Db/Demo2Db.csproj" Id="f87cfac1-1d7e-4ff8-b513-789dfb589c9e" />
+  <Project Path="../TestDBCRUDWebAPI/TestDBCRUDWebAPI.csproj" Id="d6b906d6-28bc-48e7-bd89-34be4ae644be" />
   <Project Path="CRUD Operation.csproj" />
 </Solution>

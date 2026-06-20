@@ -273,3 +273,4 @@ D:\CDAC\MSNET\MVC Practice\CRUD Operation\obj\Debug\net10.0\refint\CRUD Operatio
 D:\CDAC\MSNET\MVC Practice\CRUD Operation\obj\Debug\net10.0\CRUD Operation.pdb
 D:\CDAC\MSNET\MVC Practice\CRUD Operation\obj\Debug\net10.0\CRUD Operation.genruntimeconfig.cache
 D:\CDAC\MSNET\MVC Practice\CRUD Operation\obj\Debug\net10.0\ref\CRUD Operation.dll
+D:\CDAC\MSNET\MVC Practice\CRUD Operation\obj\Debug\net10.0\CRUD Operation.sourcelink.json
